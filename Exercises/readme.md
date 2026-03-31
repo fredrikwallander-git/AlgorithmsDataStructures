@@ -655,3 +655,64 @@ void 04_exercise2()
 
 ---
 
+## `main.cpp` - Entry Point
+
+Wire all exercises together here. Comment out exercises you have not yet reached.
+
+```cpp
+// main.cpp
+#include <iostream>
+
+// Forward declarations - implement each in this file above main()
+void 01_exercise1();
+void 01_exercise2();
+void 02_exercise1();
+void 02_exercise2();
+void 03_exercise1();
+void 03_exercise2();
+void 04_exercise1();
+void 04_exercise2();
+void 05_exercise1();
+void 05_exercise2();
+void 06_exercise1();
+void 06_exercise2();
+void 07_exercise1();
+void 08_exercise1();
+
+int main()
+{
+    // Uncomment each block as you progress through the course.
+
+    // --- 01 ---
+    // 01_exercise1();
+    // 01_exercise2();
+
+    // --- 02 ---
+    // 02_exercise1();
+    // 02_exercise2();
+
+    // --- 03 ---
+    // 03_exercise1();
+    // 03_exercise2();
+
+    // --- 04 ---
+    // 04_exercise1();
+    // 04_exercise2();
+
+    // --- 05 ---
+    // 05_exercise1();
+    // 05_exercise2();
+
+    // --- 06 ---
+    // 06_exercise1();
+    // 06_exercise2();
+
+    // --- 07 ---
+    // 07_exercise1();
+
+    // --- 08 ---
+    // 08_exercise1();
+
+    return 0;
+}
+```
